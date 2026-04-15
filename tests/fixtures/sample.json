@@ -1,0 +1,25 @@
+{
+  "tables": [
+    {
+      "name": "users",
+      "count": 3,
+      "columns": [
+        {"name": "id", "type": "int", "generator": "increment", "start": 1},
+        {"name": "name", "type": "string", "generator": "name"},
+        {"name": "email", "type": "string", "generator": "email"},
+        {"name": "role", "type": "string", "generator": "enum", "values": ["admin", "user", "guest"]},
+        {"name": "age", "type": "int", "generator": "number", "min": 18, "max": 99}
+      ]
+    },
+    {
+      "name": "posts",
+      "count": 5,
+      "columns": [
+        {"name": "id", "type": "int", "generator": "increment", "start": 1},
+        {"name": "user_id", "type": "int", "generator": "foreign_key", "table": "users", "column": "id"},
+        {"name": "title", "type": "string", "generator": "sentence", "words": 4},
+        {"name": "created_at", "type": "datetime", "generator": "datetime", "from": "2024-01-01", "to": "2026-04-01"}
+      ]
+    }
+  ]
+}
