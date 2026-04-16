@@ -104,3 +104,10 @@ docker run --rm --entrypoint /app/vendor/bin/phpunit db-seed-faker --no-coverage
 ## License
 
 MIT. Name lists in `data/` are CC0 public domain.
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://sen.ltd/portfolio/articles/db-seed-faker/
+- 📝 dev.to: https://dev.to/sendotltd/seed-data-without-a-dependency-tree-a-tiny-php-cli-instead-of-faker-1k41
+<!-- /sen-publish:links -->
